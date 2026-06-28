@@ -1,0 +1,9 @@
+{
+  "name": "备餐看板",
+  "short_name": "备餐",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f6f8fb",
+  "theme_color": "#6fc0f7",
+  "description": "库存余量、未来三天采购、训练日备餐看板"
+}
